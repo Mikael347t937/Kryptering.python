@@ -25,7 +25,7 @@ table = str.maketrans(alphabet, shifted)
 
 encrypted = plain_text.translate(table)
 
-print(encrypted)
+print("Dette er din hemelige melding: ", encrypted)
 
 
 def decrypt():
