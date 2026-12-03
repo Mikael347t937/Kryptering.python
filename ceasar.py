@@ -5,10 +5,12 @@ shift = int(input("Skriv din hemmelige nøkkel: "))
 
 
 
-shift_key = shift
 
-if shift_key == 26 or 78:
-    print("prøv en annen")
+while shift % 26 == 0:
+    print("Ugyldig nøkkel, prøv en annen!")
+    shift = int(input("Skriv inn en ny nøkkel: "))
+
+shift_key = shift
 
 shift %= 26
 
