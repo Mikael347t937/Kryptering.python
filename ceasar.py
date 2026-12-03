@@ -4,6 +4,12 @@ plain_text = input("Skriv din hemmelige melding: ")
 shift = int(input("Skriv din hemmelige nøkkel: "))
 
 
+
+shift_key = shift
+
+if shift_key == 26 or 78:
+    print("prøv en annen")
+
 shift %= 26
 
 alphabet = string.ascii_lowercase
@@ -22,8 +28,9 @@ print(encrypted)
 
 def decrypt():
     key = int(input("Skriv inn nøkkelen: "))
+  
 
-    if key == shift:
+    if key == shift_key:
         print(plain_text)
     else:
         print("Feil nøkkel!")
