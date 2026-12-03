@@ -30,7 +30,6 @@ print(encrypted)
 
 def decrypt():
     key = int(input("Skriv inn nøkkelen: "))
-  
 
     if key == shift_key:
         print(plain_text)
