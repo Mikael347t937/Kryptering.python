@@ -1,8 +1,18 @@
 import string
 
+word_list = ["hei", "jeg", "du", "er", "det",
+             "en", "som", "har", "ikke", "dette",
+             "melding", "hemmelig", "tester"]
+
 alphabet = string.ascii_lowercase
 
 encrypted = input("Skriv inn den krypterte meldingen: ")
+
+message = decrypted.lower().split()
+
+
+
+
 
 for key in range(1, 26):
     part1 = alphabet[key:]
@@ -14,4 +24,8 @@ for key in range(1, 26):
 
     decrypted = encrypted.translate(table)
 
+    
+    print(message)
+
     print("Nøkkel:", key, "Melding:", decrypted)
+
